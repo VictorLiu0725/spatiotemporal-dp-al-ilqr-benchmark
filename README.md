@@ -12,7 +12,7 @@
   <img src="docs/media/dp_al_ilqr_demo.gif" alt="3D Spatiotemporal DP + Exact AL-iLQR 4-Scenario Demo" width="900" />
 </p>
 
-> 🎬 **[Watch / Download Full 1080p Demo Video (`22.45s` MP4)](docs/media/02_Demo_1080p_DP_AL_iLQR_EN.mp4)** · 📄 **[Read Full Technical Whitepaper (LaTeX Math)](docs/Whitepaper_3D_STDP_and_RockafellarWets_AL_iLQR.md)** · 🚀 **[Get Complete C++17 + Pure NumPy + 0-Toolbox MATLAB Source (`$39` Early-Bird)](https://gumroadalbert.gumroad.com/l/dp-al-ilqr-3lang)**
+> 🎬 **[Watch / Download Full 1080p Demo Video (`22.45s` MP4)](docs/media/02_Demo_1080p_DP_AL_iLQR_EN.mp4)** · 📄 **[Read Full Technical Whitepaper (LaTeX Math)](docs/Whitepaper_3D_STDP_and_RockafellarWets_AL_iLQR.md)** · 🚀 **[Get Complete C++17 + Pure NumPy + 0-Toolbox MATLAB Source (`$39` Launch Price)](https://gumroadalbert.gumroad.com/l/dp-al-ilqr-3lang)**
 
 ---
 
@@ -65,7 +65,7 @@ This public repository hosts the **technical whitepaper, benchmark data, and vis
 - `run_live.sh`, `replay_dp_al_ilqr.py`, `visualize_dp_al_ilqr.py` — Unified Mode 1 live stream GUI & Mode 2 headless CSV recording / 1080p replay
 - `reference_telemetry/cpp/` + `VIDEO_SOURCE_MANIFEST.json` + `VIDEO_REPRODUCTION.md`
 
-👉 **[Get the Full 3-Language Source Package on Gumroad — Early-Bird `$39` (Regularly `$59`)](https://gumroadalbert.gumroad.com/l/dp-al-ilqr-3lang)**
+👉 **[Get the Full 3-Language Source Package on Gumroad — Launch Price `$39` (Regularly `$59`)](https://gumroadalbert.gumroad.com/l/dp-al-ilqr-3lang)**
 
 ---
 
