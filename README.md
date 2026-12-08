@@ -65,7 +65,7 @@ This public repository hosts the **technical whitepaper, benchmark data, and vis
 - `run_live.sh`, `replay_dp_al_ilqr.py`, `visualize_dp_al_ilqr.py` — Unified Mode 1 live stream GUI & Mode 2 headless CSV recording / 1080p replay
 - `reference_telemetry/cpp/` + `VIDEO_SOURCE_MANIFEST.json` + `VIDEO_REPRODUCTION.md`
 
-👉 **[Get the Full 3-Language Source Package on Gumroad — Launch Price `$39` (Regularly `$59`)](https://gumroadalbert.gumroad.com/l/dp-al-ilqr-3lang)**
+👉 **[Get the Full 3-Language Source Package on Gumroad — Launch Price `$39`](https://gumroadalbert.gumroad.com/l/dp-al-ilqr-3lang)**
 
 ---
 
