@@ -16,6 +16,8 @@
 
 ---
 
+> 🇨🇳 **国内用户便捷获取（B站小店 · 微信/支付宝）**：欢迎前往 **[B站小店](https://b23.tv/ffNI0de)** 获取对应中文版源码包与实机资料。
+
 ## Why This Architecture?
 
 Most open-source iLQR / CILQR repositories either:
@@ -73,3 +75,5 @@ This public repository hosts the **technical whitepaper, benchmark data, and vis
 - 🏎️ **[GameCILQR C++17 (Zero Dependencies, 0.08 ms/step)](https://github.com/VictorLiu0725/gamecilqr-autonomous-driving)** — Interactive continuous game planning (Online 2D Bayesian K-Level + 2-Round IBR + AL-CILQR) across 6 hard driving scenes ([Gumroad `$39`](https://gumroadalbert.gumroad.com/l/gamecilqr-cpp17))
 - 🔍 **[PNC-Diag MCP (Open-Source ROS 2 / MCAP / DB3 Bag Diagnostics)](https://github.com/VictorLiu0725/pnc-diag-mcp)** — Offline First-Domino root-cause diagnosis for ROS 2 / Nav2 / Autoware ([Pro Edition `$39`](https://gumroadalbert.gumroad.com/l/pnc-diag-pro))
 - 🛠️ **[Autonomy Debug Agent Skill (`$0+` Free / PWYW)](https://gumroadalbert.gumroad.com/l/autonomy-debug)** — 73-file evidence-gated ROS 2 / Nav2 / SLAM debugging skill for Claude Code, Codex, and Gemini
+
+> 🇨🇳 **国内用户便捷获取（B站小店 · 微信/支付宝）**：欢迎前往 **[B站小店](https://b23.tv/ffNI0de)** 获取对应中文版源码包与实机资料。
